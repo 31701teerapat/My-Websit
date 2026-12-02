@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รายการสินค้า</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f8fafc;
+            color: #1e293b;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            border: 1px solid #f1f5f9;
+        }
+
+        .header {
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+        .header p {
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8fafc;
+            color: #475569;
+            font-weight: 500;
+            font-size: 0.85rem;
+            padding: 12px 16px;
+            border-bottom: 1px solid #e2e8f0;
+            white-space: nowrap;
+        }
+
+        td {
+            padding: 14px 16px;
+            border-bottom: 1px solid #f1f5f9;
+            vertical-align: middle;
+            font-size: 0.95rem;
+        }
+
+        tbody tr:hover {
+            background-color: #f8fafc;
+        }
+
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .product-img {
+            width: 56px;
+            height: 56px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+            display: block;
+        }
+
+        .code-badge {
+            background-color: #f1f5f9;
+            color: #475569;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .price {
+            font-weight: 500;
+            color: #0f172a;
+        }
+
+        .stock-badge {
+            display: inline-block;
+            background-color: #ecfdf5;
+            color: #059669;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .text-right { text-align: right; }
+        .text-center { text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>รายการสินค้า</h1>
+            <p>ราคาและสต็อกสินค้า</p>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>รหัส</th>
+                        <th>รูปภาพ</th>
+                        <th>สินค้า</th>
+                        <th class="text-right">ราคา</th>
+                        <th class="text-center">คงเหลือ</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="code-badge">#01</span></td>
+                        <td><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=200&q=80" alt="อเมริกาโน่" class="product-img"></td>
+                        <td>อเมริกาโน่</td>
+                        <td class="text-right price">฿60.00</td>
+                        <td class="text-center"><span class="stock-badge">30 แก้ว</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="code-badge">#02</span></td>
+                        <td><img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?w=200&q=80" alt="มัทฉะลาเต้" class="product-img"></td>
+                        <td>มัทฉะลาเต้</td>
+                        <td class="text-right price">฿75.00</td>
+                        <td class="text-center"><span class="stock-badge">25 แก้ว</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="code-badge">#03</span></td>
+                        <td><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=200&q=80" alt="ครัวซองต์" class="product-img"></td>
+                        <td>ครัวซองต์</td>
+                        <td class="text-right price">฿85.00</td>
+                        <td class="text-center"><span class="stock-badge">15 ชิ้น</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="code-badge">#04</span></td>
+                        <td><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=200&q=80" alt="เค้กช็อกโกแลต" class="product-img"></td>
+                        <td>เค้กช็อกโกแลต</td>
+                        <td class="text-right price">฿95.00</td>
+                        <td class="text-center"><span class="stock-badge">12 ชิ้น</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
